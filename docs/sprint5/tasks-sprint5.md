@@ -23,13 +23,14 @@
 | `T-508` | Проведення та документування підсумкової ретроспективи семестру (Спринти 1–5) | Сапронов Анатолій (`@anatolijsapronov299-jpg`) | СМ | `docs/sprint5/retro-semester.md` | Виконано |
 | `T-509` | Оновлення статуту команди (`charter.md`, ролі С5 з обґрунтуванням) | Сапронов Анатолій (`@anatolijsapronov299-jpg`) | СМ | `docs/team/charter.md` | Виконано |
 | `T-512` | Підключення модуля v2.0.0 (`src/main`, `pom.xml`), теги `v1-sprint4` і `v2-sprint5`, README за шаблоном 14 (розділ «Версії») | Гаєвський Артем | ІТ | `README.md`, `pom.xml`, `src/main/java/ua/kpi/tzyapz/shopline/` | Виконано |
-| `T-513` | Прогін повного набору з UI-тестами на v1 і v2 (`mvn test -DexcludedGroups=none`, 12.12.2026), звіти UI-класів у `surefire-v1/` і `surefire-v2/`, 2 Blocked з причиною в журналі | Гаєвський Артем | ІТ | `docs/sprint5/surefire-v1/`, `docs/sprint5/surefire-v2/`, `regression-log.xlsx` | Виконано |
+| `T-513` | Прогін повного набору з UI-тестами на v1 і v2 (`mvn test -DexcludedGroups=none`, 12.12.2026), звіти UI-класів у `surefire-v1/` і `surefire-v2/`; після оновлення локатора `CartUiTest` повторний прогін — 7/7 Passed на обох версіях | Гаєвський Артем | ІТ | `docs/sprint5/surefire-v1/`, `docs/sprint5/surefire-v2/`, `regression-log.xlsx` | Виконано |
+| `T-514` | Оновлення локатора `CartUiTest` (`.toast-message`, сповіщення про видалення за текстом), повторний прогін повного набору на v1 і v2 (12.12.2026, 7/7 UI Passed), перерахунок метрик у журналі, матриці, звіті й презентації | Пінчук Катерина (`@anthro69`) | ТА | `src/test/java/ua/kpi/tzyapz/shopline/ui/CartUiTest.java`, `surefire-v1/`, `surefire-v2/`, `regression-log.xlsx`, `traceability-matrix.xlsx`, `quality-report.docx/.pdf` | Виконано |
 
 ---
 
 ## 2. Чек-лист Definition of Done (DoD) для Спринту 5
 
-- [x] Повний регресійний набір (121 перевірка: 38 ручних + 76 unit + 7 UI) виконано на версії `v2.0.0`; кожен Failed посилається на дефект; 2 Blocked (UI-тести `CartUiTest`) — з причиною в журналі.
+- [x] Повний регресійний набір (121 перевірка: 38 ручних + 76 unit + 7 UI) виконано на версії `v2.0.0`; кожен Failed посилається на дефект; Blocked і Skipped немає.
 - [x] Усі дефекти в GitHub Issues актуалізовані за результатами повторної перевірки, з коментарем і датою (`#1`–`#24`).
 - [x] Нову регресію `BUG-024` задокументовано з кроками відтворення та фактичним/очікуваним результатом.
 - [x] Матриця простежуваності `traceability-matrix.xlsx` містить усі 41 вимогу `SRS v1.1`: 34 покрито (82,9 %), 7 непокритих — з причинами на аркуші «Непокриті».
