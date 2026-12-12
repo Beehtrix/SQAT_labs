@@ -74,7 +74,7 @@ class CartUiTest {
         driver.findElement(By.cssSelector("[data-test='add-to-cart']")).click();
 
         WebElement toast = wait.until(
-                ExpectedConditions.visibilityOfElementLocated(By.cssSelector(".toast-body")));
+                ExpectedConditions.visibilityOfElementLocated(By.cssSelector(".toast-message")));
         assertTrue(toast.getText().contains("Product added to shopping cart."));
         wait.until(ExpectedConditions.textToBePresentInElementLocated(
                 By.cssSelector("[data-test='cart-quantity']"), "2"));
@@ -131,7 +131,8 @@ class CartUiTest {
         // Крок 3: видаляємо рядок Pliers (другий рядок) і перевіряємо повідомлення та перерахунок
         rows.get(1).findElement(By.cssSelector("a.btn-danger")).click();
         WebElement deletedToast = wait.until(
-                ExpectedConditions.visibilityOfElementLocated(By.cssSelector(".toast-body")));
+                ExpectedConditions.visibilityOfElementLocated(By.xpath(
+                        "//div[contains(@class,'toast-message')][contains(normalize-space(),'Product deleted.')]")));
         assertTrue(deletedToast.getText().contains("Product deleted."));
 
         wait.until(d -> d.findElements(By.cssSelector("table tbody tr")).size() == 1);
